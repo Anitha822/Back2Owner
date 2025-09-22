@@ -1,0 +1,104 @@
+/* Home.css */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+.home {
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+  background-color: #fff;
+  min-height: 100vh;
+}
+
+/* Header */
+.hero-section {
+  background-color: #1e69de; /* Your primary color */
+  color: white;
+  padding: 60px 20px;
+}
+
+.app-logo {
+  height: 80px;
+  filter: drop-shadow(0 0 5px rgba(0,0,0,0.3));
+}
+
+.app-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+  letter-spacing: 2px;
+}
+
+.tagline {
+  font-size: 1.3rem;
+  font-weight: 400;
+  opacity: 0.85;
+}
+
+/* Buttons */
+.button-group button {
+  min-width: 180px;
+  font-weight: 600;
+  box-shadow: 0 4px 8px rgba(30,105,222, 0.3);
+  transition: background-color 0.3s ease;
+}
+
+.button-group button:hover {
+  filter: brightness(1.1);
+}
+
+/* How it Works Section */
+.how-it-works {
+  background-color: #f8f9fa;
+}
+
+.section-title {
+  font-weight: 700;
+  font-size: 2.5rem;
+  color: #1e69de;
+}
+
+.carousel-content {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.carousel-content h3 {
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1e69de;
+  font-size: 1.8rem;
+}
+
+.carousel-content p {
+  font-size: 1.1rem;
+  color: #444;
+}
+
+/* Campus Map Illustration */
+.illustration-section {
+  padding: 0 20px 40px;
+}
+
+.campus-map {
+  max-width: 90%;
+  max-height: 350px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  object-fit: contain;
+  user-select: none;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .app-title {
+    font-size: 2.2rem;
+  }
+
+  .carousel-content h3 {
+    font-size: 1.4rem;
+  }
+
+  .button-group button {
+    width: 100%;
+  }
+}
